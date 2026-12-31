@@ -4,7 +4,7 @@
 Contributors:      WordPress Telex
 Tags:              block, addtoany, social sharing, widget
 Tested up to:      6.8
-Stable tag:        0.2.1
+Stable tag:        0.2.2
 License:           GPLv2 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -60,6 +60,9 @@ AddToAnyプラグインの設定に基づいた共有ボタンが表示されま
 
 == Changelog ==
 
+= 0.2.2 =
+* セキュリティ: 開発用依存パッケージ（PHP_CodeSniffer / WPCS / npm 開発ツール）の既知の脆弱性を修正（プラグイン本体の動作に変更はありません）
+
 = 0.2.1 =
 * ビルドに block.json / render.php が含まれず、ブロックエディタにブロックが表示されない不具合を修正
 * ブロックのCSSクラス名が実際の登録名と一致せず、スタイルが適用されない不具合を修正
@@ -74,6 +77,9 @@ AddToAnyプラグインの設定に基づいた共有ボタンが表示されま
 * ボタンサイズとスタイルのカスタマイズオプション
 
 == Upgrade Notice ==
+
+= 0.2.2 =
+開発用依存パッケージのセキュリティ更新です。プラグインの動作に変更はありません。
 
 = 0.2.1 =
 ブロックがエディタに表示されない不具合の修正です。更新を推奨します。
