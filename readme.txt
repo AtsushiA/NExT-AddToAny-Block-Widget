@@ -4,7 +4,7 @@
 Contributors:      WordPress Telex
 Tags:              block, addtoany, social sharing, widget
 Tested up to:      6.8
-Stable tag:        0.2.2
+Stable tag:        0.2.3
 License:           GPLv2 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -59,6 +59,9 @@ AddToAnyプラグインの設定に基づいた共有ボタンが表示されま
 3. フロントエンドでの表示例
 
 == Changelog ==
+
+= 0.2.3 =
+* CI: WordPress 最新版を API で取得してテストするよう変更
 
 = 0.2.2 =
 * セキュリティ: 開発用依存パッケージ（PHP_CodeSniffer / WPCS / npm 開発ツール）の既知の脆弱性を修正（プラグイン本体の動作に変更はありません）
